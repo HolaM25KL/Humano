@@ -1,0 +1,16 @@
+# South Africa (NIDS 2008-2024) Calibration Config
+country:
+  code: "south_africa"
+  name: "South Africa"
+  dataset_primary: "National Income Dynamics Study (SALDRU/UCT)"
+  sample_size: 28000
+  empirical_moments:
+    target_ige: 0.68
+    target_gini: 0.63
+    q1_to_q5_mobility_prob: 0.042
+    gender_wage_gap: 0.28
+    segregation_index: 0.72
+    neighborhood_penalty: 0.35
+  macro:
+    unemployment_base: 0.28
+    informal_sector_share: 0.28

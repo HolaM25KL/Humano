@@ -1,0 +1,27 @@
+# Base Configuration for Social Mobility Simulator
+simulation:
+  name: "SocialMobilitySimulator_HDT_ABM"
+  version: "2.5.0"
+  random_seed: 42
+  num_agents: 1000
+  total_years: 40
+  start_calendar_year: 1990
+
+macro:
+  gdp_growth_mean: 0.025
+  gdp_growth_std: 0.020
+  base_inflation: 0.045
+  unemployment_base: 0.15
+
+rl_engine:
+  architecture: "ActorCritic_PPO"
+  state_dimension: 16
+  action_dimension: 8
+  learning_rate: 0.001
+  gamma_discount: 0.98
+  risk_aversion_crra: 1.8
+
+ethics:
+  enforce_fairness_constraints: true
+  min_disparate_impact_ratio: 0.80
+  confidence_interval_level: 0.95

@@ -1,0 +1,6 @@
+{
+  "name": "Social Mobility Simulator",
+  "description": "Human Digital Twins (HDT) multi-agent simulation framework with Deep RL decision engines, empirical calibration (NIDS, IHDS, POF), 3D trajectory visualizer, and policy counterfactual analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
